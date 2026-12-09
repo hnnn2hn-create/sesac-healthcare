@@ -1,0 +1,3 @@
+﻿id,sex,age,height_cm,weight_kg,sbp,dbp,fpg,smoker
+SYN-002,F,34,160.2,51.0,118,76,88,N
+SYN-010,F,55,150.0,45.0,119,79,85,N
